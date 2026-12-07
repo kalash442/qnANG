@@ -1,0 +1,14 @@
+name: WindCannon
+version: 1.0
+main: me.windcannon.WindCannon
+api-version: '1.21'
+commands:
+  windcannon:
+    description: Give Wind Cannon (OP only)
+    usage: /windcannon
+    permission: windcannon.give
+    permission-message: You do not have permission to use this command.
+permissions:
+  windcannon.give:
+    description: Allows giving the Wind Cannon
+    default: op
